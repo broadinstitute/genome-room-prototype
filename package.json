@@ -25,7 +25,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^5.1.2",
     "pattern-deploy": "github:broadinstitute/pattern-deploy#v0.1.6",
-    "vite": "^7.3.1"
+    "vite": "^7.3.8"
   },
   "comment:optionalDependencies": "Pin the Linux rollup native binary (matching the locked rollup version) so CI on ubuntu installs it. A macOS-generated lockfile otherwise omits it and the build fails with 'Cannot find module @rollup/rollup-linux-x64-gnu' (npm/cli#4828). It's optional, so macOS/other platforms skip it cleanly.",
   "optionalDependencies": {
